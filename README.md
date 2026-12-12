@@ -1,5 +1,10 @@
 # Project: Landmark Classification & Tagging for Social Media Project
 
+```md
+#Author: Eduardo Nicacio
+#Date: Dec. 12th, 2026
+```
+
 ## Project Overview
 
 Welcome to the Convolutional Neural Networks (CNN) project!
